@@ -8,3 +8,6 @@ employed as a central element of gameplay. The goal of this project is to explor
 variations of flocking algorithms. To this end, we design, prototype and test video games centered on those novel mechanisms.
 In particular, we develop a player-versus-player (PvP) game where players are members of distinct flocks and can choose when
 to disproportionally augment the extent of their influence (cohesion, alignment, separation) on their fellow NPCs.
+
+## License
+Code: MIT. Assets: all rights reserved.

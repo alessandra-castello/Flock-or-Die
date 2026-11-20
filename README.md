@@ -1,5 +1,5 @@
 # Flock or Die
-A game prototype developed for my final Bachelor’s thesis, “A Novel Flocking-Based Gameplay Mechanism for Video Games”.
+A game prototype designed and developed for my final Bachelor’s thesis, “A Novel Flocking-Based Gameplay Mechanism for Video Games”.
 
 ## Abstract
 Flocking algorithms are successfully used in many video games for tasks such as orchestrating behaviours of large groups of

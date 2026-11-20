@@ -1,5 +1,5 @@
 # Flock or Die
-A Novel Flocking-Based Gameplay Mechanism for Video Games. Thesis project.
+A Novel Flocking-Based Gameplay Mechanism for Video Games (Thesis project)
 
 ## Abstract
 Flocking algorithms are successfully used in many video games for tasks such as orchestrating behaviours of large groups of

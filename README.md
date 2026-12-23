@@ -23,7 +23,7 @@ to disproportionally augment the extent of their influence (cohesion, alignment,
 ## Documentation
 [Read the full thesis](docs/A%20Novel%20Flocking-Based%20Gameplay%20Mechanism%20for%20Video%20Games.pdf).
 
-##
+## Play Online
 Playable web build on [Unity Play](https://play.unity.com/en/games/504c614f-78a1-4052-b87c-ac80158e63b8/flock-or-die).
 
 ## License
